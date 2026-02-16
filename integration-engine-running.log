@@ -1,0 +1,329 @@
+
+> @golemio/integration-engine@2.21.12 dev-start
+> ts-node-dev -r dotenv/config ./src/index.ts
+
+[INFO] 16:41:48 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.1, typescript ver. 5.1.3)
+[16:41:53.372] [32mINFO[39m: [36mCommit SHA: N/A[39m
+[16:41:53.455] [32mINFO[39m: [36mListening at http://localhost:3006/[39m
+2026-02-15T15:41:53.621Z golemio:integration-engine:silly Executing (default): SELECT 1+1 AS result {
+  plain: true,
+  raw: true,
+  logging: [Function (anonymous)],
+  type: 'SELECT'
+}
+2026-02-15T15:41:54.397Z golemio:integration-engine:silly [StorageServiceFactory] Storage is disabled.
+(node:72036) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(sequelize) Warning: PostgresSQL does not support 'DOUBLE PRECISION' with LENGTH, UNSIGNED or ZEROFILL. Plain 'DOUBLE PRECISION' will be used instead. 
+>> Check: http://www.postgresql.org/docs/9.4/static/datatype.html
+(sequelize) Warning: PostgresSQL does not support 'INTEGER' with LENGTH, UNSIGNED or ZEROFILL. Plain 'INTEGER' will be used instead. 
+>> Check: http://www.postgresql.org/docs/9.4/static/datatype.html
+[16:41:53.622] [32mINFO[39m: [36mConnected to PostgreSQL![39m
+[16:41:59.830] [32mINFO[39m: [36mConnected to Redis![39m
+[16:41:59.879] [32mINFO[39m: [36m[AMQP] Connected to Queue![39m
+[16:42:00.462] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.airqualitystations.refresh1HDataInDB[39m
+[16:42:00.463] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.airqualitystations.refresh3HDataInDB[39m
+[16:42:00.464] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.airqualitystations.updateDistrict[39m
+[16:42:00.465] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshCameaDataLastXHoursInDB[39m
+[16:42:00.466] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshCameaDataPreviousDayInDB[39m
+[16:42:00.467] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshCameaDataSpecificDayInDB[39m
+[16:42:00.467] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshEcoCounterDataInDB[39m
+[16:42:00.471] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.updateCamea[39m
+[16:42:00.472] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.updateEcoCounter[39m
+[16:42:00.473] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.citydistricts.refreshDataInDB[39m
+[16:42:00.474] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticsoict.fetchData[39m
+[16:42:00.475] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticsoict.fetchConsumption[39m
+[16:42:00.476] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticsoict.fetchAccessConfiguration[39m
+[16:42:00.477] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energetics.fetchVpalacXDaysData[39m
+[16:42:00.477] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energetics.fetchVpalacXHoursData[39m
+[16:42:00.478] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchMeasurementsFromProviders[39m
+[16:42:00.479] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchMeasurementsFromEEProviders[39m
+[16:42:00.480] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchMeasurementOptionsStaticData[39m
+[16:42:00.481] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchVeoliaMeasurements[39m
+[16:42:00.481] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchPpasMeasurements[39m
+[16:42:00.482] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchPpasEEMeasurements[39m
+[16:42:00.483] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchPreElectroMeasurementsTask[39m
+[16:42:00.483] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.savePtasMeasurements[39m
+[16:42:00.484] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.processPreEanMeasurements[39m
+[16:42:00.485] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.fetchPpasMeasurements[39m
+[16:42:00.486] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processPrediData[39m
+[16:42:00.487] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoLookup[39m
+[16:42:00.487] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoBuildings[39m
+[16:42:00.488] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoStructures[39m
+[16:42:00.489] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoGeometry[39m
+[16:42:00.489] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.fetchPpasDistribution[39m
+[16:42:00.490] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.fcd.saveFloatingCarData[39m
+[16:42:00.491] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.fcd.saveRegionsData[39m
+[16:42:00.491] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.fcd.regionsDataRetention[39m
+[16:42:00.492] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.refreshCubes[39m
+[16:42:00.492] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getAnalytics[39m
+[16:42:00.493] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getSinks[39m
+[16:42:00.493] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getSinksHistoryPayloads[39m
+[16:42:00.494] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getSinksHistory[39m
+[16:42:00.495] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.refreshMatViewPedestriansDetectApi[39m
+[16:42:00.495] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.counters.refreshEcoCounterDataInDB[39m
+[16:42:00.496] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.counters.updateEcoCounter[39m
+[16:42:00.497] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.chmu.downloadMeasurementsTask[39m
+[16:42:00.497] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.medicalinstitutions.refreshDataInDB[39m
+[16:42:00.498] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.medicalinstitutions.updateGeoAndDistrict[39m
+[16:42:00.498] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshSensorViews[39m
+[16:42:00.499] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshSensorDevices[39m
+[16:42:00.500] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshMeasurements[39m
+[16:42:00.500] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshMeasurementsById[39m
+[16:42:00.501] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mobileappstatistics.refreshAppStoreDataInDB[39m
+[16:42:00.502] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mobileappstatistics.refreshPlayStoreDataInDB[39m
+[16:42:00.503] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveAccountsDataToDB[39m
+[16:42:00.504] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveCouponsDataToDB[39m
+[16:42:00.504] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveCustomersDataToDB[39m
+[16:42:00.505] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveTokensDataToDB[39m
+[16:42:00.506] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveZonesDataToDB[39m
+[16:42:00.506] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.savePlacesPvPDataToDB[39m
+[16:42:00.507] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveVisitsPvPDataToDB[39m
+[16:42:00.507] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveVouchersPvPDataToDB[39m
+[16:42:00.508] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalauthorities.refreshDataInDB[39m
+[16:42:00.509] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalauthorities.refreshWaitingQueues[39m
+[16:42:00.509] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalauthorities.saveWaitingQueuesDataToHistory[39m
+[16:42:00.510] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipallibraries.refreshDataInDB[39m
+[16:42:00.511] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipallibraries.updateDistrict[39m
+[16:42:00.511] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalpolicestations.refreshDataInDB[39m
+[16:42:00.512] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalpolicestations.updateAddressAndDistrict[39m
+[16:42:00.513] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.saveTrafficInfo[39m
+[16:42:00.513] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.saveTrafficRestrictions[39m
+[16:42:00.514] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.saveTrafficRestrictionsRegions[39m
+[16:42:00.514] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.regionsDataRetention[39m
+[16:42:00.515] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.refreshGlobalNetworkData[39m
+[16:42:00.516] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveKoridConfToDB[39m
+[16:42:00.517] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveKoridDataToDB[39m
+[16:42:00.517] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateZtpParkings[39m
+[16:42:00.518] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.statictariffsworker.updateStaticTariffs[39m
+[16:42:00.518] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAddress[39m
+[16:42:00.519] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateLocationAddress[39m
+[16:42:00.520] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAddressAndName[39m
+[16:42:00.520] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAllParkingAdresses[39m
+[16:42:00.521] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAllParkingsLocationAdresses[39m
+[16:42:00.521] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateMissingParkingsAddresses[39m
+[16:42:00.522] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateMissingParkingsLocationAddresses[39m
+[16:42:00.522] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveMrParkitData[39m
+[16:42:00.523] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.calculateAverageOccupancy[39m
+[16:42:00.524] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictParkingJobs[39m
+[16:42:00.524] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictParkingData[39m
+[16:42:00.525] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictPaymentJobs[39m
+[16:42:00.525] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictPaymentsData[39m
+[16:42:00.526] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictTariffsJobs[39m
+[16:42:00.526] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictTariffsData[39m
+[16:42:00.527] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIsphkMeasurements[39m
+[16:42:00.527] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictProhibitionsJobs[39m
+[16:42:00.528] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictProhibitionsDataTask[39m
+[16:42:00.529] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictEntrancesJobsTask[39m
+[16:42:00.529] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictEntrancesData[39m
+[16:42:00.530] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.savePmdpMeasurements[39m
+[16:42:00.531] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveBedrichovData[39m
+[16:42:00.531] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveGreenCenterMeasurements[39m
+[16:42:00.532] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateGreenCenterMeasurementJobs[39m
+[16:42:00.533] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveTskOffStreetMeasurements[39m
+[16:42:00.533] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictParkingMachinesTask[39m
+[16:42:00.534] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictParkingMachines[39m
+[16:42:00.534] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateSmart4CityData[39m
+[16:42:00.535] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingSections[39m
+[16:42:00.535] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingSectionLevel251[39m
+[16:42:00.536] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingSectionLevel253[39m
+[16:42:00.536] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingMachines[39m
+[16:42:00.537] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskTariffs[39m
+[16:42:00.538] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkingsources.updateParkingSource[39m
+[16:42:00.539] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.playgrounds.refreshDataInDB[39m
+[16:42:00.539] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.playgrounds.updateAddressAndDistrict[39m
+[16:42:00.540] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rush-hour-aggregation.aggregateData[39m
+[16:42:00.540] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rush-hour-aggregation.refreshHistoricViews[39m
+[16:42:00.541] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rsdtmcosmmapping.RsdTmsOsmMappingRefresh[39m
+[16:42:00.541] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.vehiclesharingstaticdata.fetchStaticDataFromRemoteSource[39m
+[16:42:00.542] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.vehiclesharingstaticdata.refreshStaticDataInDb[39m
+[16:42:00.543] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.vehiclesharingstaticdata.refreshVehicleAddresses[39m
+[16:42:00.543] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.nextbikeworker.fetchNextbikeFlexzones[39m
+[16:42:00.544] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.nextbikeworker.saveNextbikeSystemRegions[39m
+[16:42:00.544] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.nextbikeworker.refreshNextbikeData[39m
+[16:42:00.545] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rekolavehiclesharing.refreshRekolaGeofencingData[39m
+[16:42:00.546] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rekolavehiclesharing.refreshRekolaTrackableData[39m
+[16:42:00.546] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingGeofencingData[39m
+[16:42:00.547] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingVehiclesData[39m
+[16:42:00.547] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.limebikesharing.refreshLimeStaticData[39m
+[16:42:00.548] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.limebikesharing.refreshLimeTrackableData[39m
+[16:42:00.549] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshKsnkoData[39m
+[16:42:00.550] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshSensorVendorData[39m
+[16:42:00.550] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshSensorMeasurements[39m
+[16:42:00.551] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshSensorPicks[39m
+[16:42:00.551] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateSensorsFromTo[39m
+[16:42:00.552] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateSensorsForMonth[39m
+[16:42:00.553] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateSensorsForPreviousTwoMonths[39m
+[16:42:00.553] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.collectPickDatesFromPsas[39m
+[16:42:00.554] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.containersChangeTask[39m
+[16:42:00.555] [32mINFO[39m: [36m[RETRY] Enabled for queue: dataplatform.wastecollection.iTopDownloadTaskRetry[39m
+[16:42:00.556] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateBulkyContainersTask[39m
+[16:42:00.556] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.sendDataToVenzeoTask[39m
+[16:42:00.557] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.psasRealPicksDates[39m
+[16:42:00.558] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollectionyards.refreshDataInDB[39m
+[16:42:00.558] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollectionyards.updateDistrict[39m
+[16:42:00.665] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.airqualitystations.refresh1HDataInDB. {key *.dataplatform.airqualitystations.refresh1HDataInDB}[39m
+[16:42:00.667] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.airqualitystations.refresh3HDataInDB. {key *.dataplatform.airqualitystations.refresh3HDataInDB}[39m
+[16:42:00.667] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.airqualitystations.updateDistrict. {key *.dataplatform.airqualitystations.updateDistrict}[39m
+[16:42:00.668] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.bicyclecounters.refreshCameaDataLastXHoursInDB. {key *.dataplatform.bicyclecounters.refreshCameaDataLastXHoursInDB}[39m
+[16:42:00.669] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.bicyclecounters.refreshCameaDataPreviousDayInDB. {key *.dataplatform.bicyclecounters.refreshCameaDataPreviousDayInDB}[39m
+[16:42:00.670] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.bicyclecounters.refreshCameaDataSpecificDayInDB. {key *.dataplatform.bicyclecounters.refreshCameaDataSpecificDayInDB}[39m
+[16:42:00.671] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.bicyclecounters.refreshEcoCounterDataInDB. {key *.dataplatform.bicyclecounters.refreshEcoCounterDataInDB}[39m
+[16:42:00.671] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.bicyclecounters.updateCamea. {key *.dataplatform.bicyclecounters.updateCamea}[39m
+[16:42:00.672] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.bicyclecounters.updateEcoCounter. {key *.dataplatform.bicyclecounters.updateEcoCounter}[39m
+[16:42:00.673] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.citydistricts.refreshDataInDB. {key *.dataplatform.citydistricts.refreshDataInDB}[39m
+[16:42:00.674] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticsoict.fetchData. {key *.dataplatform.energeticsoict.fetchData}[39m
+[16:42:00.675] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticsoict.fetchConsumption. {key *.dataplatform.energeticsoict.fetchConsumption}[39m
+[16:42:00.675] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticsoict.fetchAccessConfiguration. {key *.dataplatform.energeticsoict.fetchAccessConfiguration}[39m
+[16:42:00.676] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energetics.fetchVpalacXDaysData. {key *.dataplatform.energetics.fetchVpalacXDaysData}[39m
+[16:42:00.677] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energetics.fetchVpalacXHoursData. {key *.dataplatform.energetics.fetchVpalacXHoursData}[39m
+[16:42:00.678] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchMeasurementsFromProviders. {key *.dataplatform.energeticscommodity.fetchMeasurementsFromProviders}[39m
+[16:42:00.678] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchMeasurementsFromEEProviders. {key *.dataplatform.energeticscommodity.fetchMeasurementsFromEEProviders}[39m
+[16:42:00.679] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchMeasurementOptionsStaticData. {key *.dataplatform.energeticscommodity.fetchMeasurementOptionsStaticData}[39m
+[16:42:00.680] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchVeoliaMeasurements. {key *.dataplatform.energeticscommodity.fetchVeoliaMeasurements}[39m
+[16:42:00.681] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchPpasMeasurements. {key *.dataplatform.energeticscommodity.fetchPpasMeasurements}[39m
+[16:42:00.682] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchPpasEEMeasurements. {key *.dataplatform.energeticscommodity.fetchPpasEEMeasurements}[39m
+[16:42:00.683] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.fetchPreElectroMeasurementsTask. {key *.dataplatform.energeticscommodity.fetchPreElectroMeasurementsTask}[39m
+[16:42:00.683] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.savePtasMeasurements. {key *.dataplatform.energeticscommodity.savePtasMeasurements}[39m
+[16:42:00.684] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.energeticscommodity.processPreEanMeasurements. {key *.dataplatform.energeticscommodity.processPreEanMeasurements}[39m
+[16:42:00.685] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.fetchPpasMeasurements. {key *.dataplatform.enapoenergetics.fetchPpasMeasurements}[39m
+[16:42:00.685] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.processPrediData. {key *.dataplatform.enapoenergetics.processPrediData}[39m
+[16:42:00.686] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.processEnoLookup. {key *.dataplatform.enapoenergetics.processEnoLookup}[39m
+[16:42:00.687] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.processEnoBuildings. {key *.dataplatform.enapoenergetics.processEnoBuildings}[39m
+[16:42:00.688] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.processEnoStructures. {key *.dataplatform.enapoenergetics.processEnoStructures}[39m
+[16:42:00.689] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.processEnoGeometry. {key *.dataplatform.enapoenergetics.processEnoGeometry}[39m
+[16:42:00.690] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.enapoenergetics.fetchPpasDistribution. {key *.dataplatform.enapoenergetics.fetchPpasDistribution}[39m
+[16:42:00.690] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.fcd.saveFloatingCarData. {key *.dataplatform.fcd.saveFloatingCarData}[39m
+[16:42:00.691] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.fcd.saveRegionsData. {key *.dataplatform.fcd.saveRegionsData}[39m
+[16:42:00.692] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.fcd.regionsDataRetention. {key *.dataplatform.fcd.regionsDataRetention}[39m
+[16:42:00.693] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.flowmeasurements.refreshCubes. {key *.dataplatform.flowmeasurements.refreshCubes}[39m
+[16:42:00.694] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.flowmeasurements.getAnalytics. {key *.dataplatform.flowmeasurements.getAnalytics}[39m
+[16:42:00.695] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.flowmeasurements.getSinks. {key *.dataplatform.flowmeasurements.getSinks}[39m
+[16:42:00.696] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.flowmeasurements.getSinksHistoryPayloads. {key *.dataplatform.flowmeasurements.getSinksHistoryPayloads}[39m
+[16:42:00.696] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.flowmeasurements.getSinksHistory. {key *.dataplatform.flowmeasurements.getSinksHistory}[39m
+[16:42:00.697] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.flowmeasurements.refreshMatViewPedestriansDetectApi. {key *.dataplatform.flowmeasurements.refreshMatViewPedestriansDetectApi}[39m
+[16:42:00.698] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.counters.refreshEcoCounterDataInDB. {key *.dataplatform.counters.refreshEcoCounterDataInDB}[39m
+[16:42:00.699] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.counters.updateEcoCounter. {key *.dataplatform.counters.updateEcoCounter}[39m
+[16:42:00.699] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.chmu.downloadMeasurementsTask. {key *.dataplatform.chmu.downloadMeasurementsTask}[39m
+[16:42:00.700] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.medicalinstitutions.refreshDataInDB. {key *.dataplatform.medicalinstitutions.refreshDataInDB}[39m
+[16:42:00.701] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.medicalinstitutions.updateGeoAndDistrict. {key *.dataplatform.medicalinstitutions.updateGeoAndDistrict}[39m
+[16:42:00.702] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.microclimate.refreshSensorViews. {key *.dataplatform.microclimate.refreshSensorViews}[39m
+[16:42:00.702] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.microclimate.refreshSensorDevices. {key *.dataplatform.microclimate.refreshSensorDevices}[39m
+[16:42:00.703] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.microclimate.refreshMeasurements. {key *.dataplatform.microclimate.refreshMeasurements}[39m
+[16:42:00.704] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.microclimate.refreshMeasurementsById. {key *.dataplatform.microclimate.refreshMeasurementsById}[39m
+[16:42:00.705] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mobileappstatistics.refreshAppStoreDataInDB. {key *.dataplatform.mobileappstatistics.refreshAppStoreDataInDB}[39m
+[16:42:00.706] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mobileappstatistics.refreshPlayStoreDataInDB. {key *.dataplatform.mobileappstatistics.refreshPlayStoreDataInDB}[39m
+[16:42:00.707] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveAccountsDataToDB. {key *.dataplatform.mosbackend.saveAccountsDataToDB}[39m
+[16:42:00.708] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveCouponsDataToDB. {key *.dataplatform.mosbackend.saveCouponsDataToDB}[39m
+[16:42:00.708] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveCustomersDataToDB. {key *.dataplatform.mosbackend.saveCustomersDataToDB}[39m
+[16:42:00.709] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveTokensDataToDB. {key *.dataplatform.mosbackend.saveTokensDataToDB}[39m
+[16:42:00.710] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveZonesDataToDB. {key *.dataplatform.mosbackend.saveZonesDataToDB}[39m
+[16:42:00.711] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.savePlacesPvPDataToDB. {key *.dataplatform.mosbackend.savePlacesPvPDataToDB}[39m
+[16:42:00.712] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveVisitsPvPDataToDB. {key *.dataplatform.mosbackend.saveVisitsPvPDataToDB}[39m
+[16:42:00.712] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.mosbackend.saveVouchersPvPDataToDB. {key *.dataplatform.mosbackend.saveVouchersPvPDataToDB}[39m
+[16:42:00.713] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipalauthorities.refreshDataInDB. {key *.dataplatform.municipalauthorities.refreshDataInDB}[39m
+[16:42:00.714] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipalauthorities.refreshWaitingQueues. {key *.dataplatform.municipalauthorities.refreshWaitingQueues}[39m
+[16:42:00.715] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipalauthorities.saveWaitingQueuesDataToHistory. {key *.dataplatform.municipalauthorities.saveWaitingQueuesDataToHistory}[39m
+[16:42:00.716] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipallibraries.refreshDataInDB. {key *.dataplatform.municipallibraries.refreshDataInDB}[39m
+[16:42:00.716] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipallibraries.updateDistrict. {key *.dataplatform.municipallibraries.updateDistrict}[39m
+[16:42:00.717] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipalpolicestations.refreshDataInDB. {key *.dataplatform.municipalpolicestations.refreshDataInDB}[39m
+[16:42:00.718] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.municipalpolicestations.updateAddressAndDistrict. {key *.dataplatform.municipalpolicestations.updateAddressAndDistrict}[39m
+[16:42:00.719] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ndic.saveTrafficInfo. {key *.dataplatform.ndic.saveTrafficInfo}[39m
+[16:42:00.720] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ndic.saveTrafficRestrictions. {key *.dataplatform.ndic.saveTrafficRestrictions}[39m
+[16:42:00.721] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ndic.saveTrafficRestrictionsRegions. {key *.dataplatform.ndic.saveTrafficRestrictionsRegions}[39m
+[16:42:00.539] [32mINFO[39m: [36mConnected to PostgreSQL![39m
+[16:42:00.722] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ndic.regionsDataRetention. {key *.dataplatform.ndic.regionsDataRetention}[39m
+[16:42:00.723] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ndic.refreshGlobalNetworkData. {key *.dataplatform.ndic.refreshGlobalNetworkData}[39m
+[16:42:00.724] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveKoridConfToDB. {key *.dataplatform.parkings.saveKoridConfToDB}[39m
+[16:42:00.725] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveKoridDataToDB. {key *.dataplatform.parkings.saveKoridDataToDB}[39m
+[16:42:00.726] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateZtpParkings. {key *.dataplatform.parkings.updateZtpParkings}[39m
+[16:42:00.727] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.statictariffsworker.updateStaticTariffs. {key *.dataplatform.statictariffsworker.updateStaticTariffs}[39m
+[16:42:00.727] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateAddress. {key *.dataplatform.parkings.updateAddress}[39m
+[16:42:00.728] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateLocationAddress. {key *.dataplatform.parkings.updateLocationAddress}[39m
+[16:42:00.729] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateAddressAndName. {key *.dataplatform.parkings.updateAddressAndName}[39m
+[16:42:00.730] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateAllParkingAdresses. {key *.dataplatform.parkings.updateAllParkingAdresses}[39m
+[16:42:00.730] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateAllParkingsLocationAdresses. {key *.dataplatform.parkings.updateAllParkingsLocationAdresses}[39m
+[16:42:00.731] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateMissingParkingsAddresses. {key *.dataplatform.parkings.updateMissingParkingsAddresses}[39m
+[16:42:00.732] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateMissingParkingsLocationAddresses. {key *.dataplatform.parkings.updateMissingParkingsLocationAddresses}[39m
+[16:42:00.733] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveMrParkitData. {key *.dataplatform.parkings.saveMrParkitData}[39m
+[16:42:00.733] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.calculateAverageOccupancy. {key *.dataplatform.parkings.calculateAverageOccupancy}[39m
+[16:42:00.734] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateIptOictParkingJobs. {key *.dataplatform.parkings.generateIptOictParkingJobs}[39m
+[16:42:00.735] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIptOictParkingData. {key *.dataplatform.parkings.saveIptOictParkingData}[39m
+[16:42:00.736] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateIptOictPaymentJobs. {key *.dataplatform.parkings.generateIptOictPaymentJobs}[39m
+[16:42:00.736] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIptOictPaymentsData. {key *.dataplatform.parkings.saveIptOictPaymentsData}[39m
+[16:42:00.737] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateIptOictTariffsJobs. {key *.dataplatform.parkings.generateIptOictTariffsJobs}[39m
+[16:42:00.738] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIptOictTariffsData. {key *.dataplatform.parkings.saveIptOictTariffsData}[39m
+[16:42:00.739] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIsphkMeasurements. {key *.dataplatform.parkings.saveIsphkMeasurements}[39m
+[16:42:00.740] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateIptOictProhibitionsJobs. {key *.dataplatform.parkings.generateIptOictProhibitionsJobs}[39m
+[16:42:00.740] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIptOictProhibitionsDataTask. {key *.dataplatform.parkings.saveIptOictProhibitionsDataTask}[39m
+[16:42:00.741] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateIptOictEntrancesJobsTask. {key *.dataplatform.parkings.generateIptOictEntrancesJobsTask}[39m
+[16:42:00.742] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIptOictEntrancesData. {key *.dataplatform.parkings.saveIptOictEntrancesData}[39m
+[16:42:00.743] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.savePmdpMeasurements. {key *.dataplatform.parkings.savePmdpMeasurements}[39m
+[16:42:00.743] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveBedrichovData. {key *.dataplatform.parkings.saveBedrichovData}[39m
+[16:42:00.744] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveGreenCenterMeasurements. {key *.dataplatform.parkings.saveGreenCenterMeasurements}[39m
+[16:42:00.745] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateGreenCenterMeasurementJobs. {key *.dataplatform.parkings.generateGreenCenterMeasurementJobs}[39m
+[16:42:00.746] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveTskOffStreetMeasurements. {key *.dataplatform.parkings.saveTskOffStreetMeasurements}[39m
+[16:42:00.746] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.generateIptOictParkingMachinesTask. {key *.dataplatform.parkings.generateIptOictParkingMachinesTask}[39m
+[16:42:00.747] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.saveIptOictParkingMachines. {key *.dataplatform.parkings.saveIptOictParkingMachines}[39m
+[16:42:00.748] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkings.updateSmart4CityData. {key *.dataplatform.parkings.updateSmart4CityData}[39m
+[16:42:00.749] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.tskparkingworker.saveTskParkingSections. {key *.dataplatform.tskparkingworker.saveTskParkingSections}[39m
+[16:42:00.749] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.tskparkingworker.saveTskParkingSectionLevel251. {key *.dataplatform.tskparkingworker.saveTskParkingSectionLevel251}[39m
+[16:42:00.750] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.tskparkingworker.saveTskParkingSectionLevel253. {key *.dataplatform.tskparkingworker.saveTskParkingSectionLevel253}[39m
+[16:42:00.751] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.tskparkingworker.saveTskParkingMachines. {key *.dataplatform.tskparkingworker.saveTskParkingMachines}[39m
+[16:42:00.752] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.tskparkingworker.saveTskTariffs. {key *.dataplatform.tskparkingworker.saveTskTariffs}[39m
+[16:42:00.753] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.parkingsources.updateParkingSource. {key *.dataplatform.parkingsources.updateParkingSource}[39m
+[16:42:00.753] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.playgrounds.refreshDataInDB. {key *.dataplatform.playgrounds.refreshDataInDB}[39m
+[16:42:00.754] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.playgrounds.updateAddressAndDistrict. {key *.dataplatform.playgrounds.updateAddressAndDistrict}[39m
+[16:42:00.755] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.rush-hour-aggregation.aggregateData. {key *.dataplatform.rush-hour-aggregation.aggregateData}[39m
+[16:42:00.756] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.rush-hour-aggregation.refreshHistoricViews. {key *.dataplatform.rush-hour-aggregation.refreshHistoricViews}[39m
+[16:42:00.756] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.rsdtmcosmmapping.RsdTmsOsmMappingRefresh. {key *.dataplatform.rsdtmcosmmapping.RsdTmsOsmMappingRefresh}[39m
+[16:42:00.757] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.vehiclesharingstaticdata.fetchStaticDataFromRemoteSource. {key *.dataplatform.vehiclesharingstaticdata.fetchStaticDataFromRemoteSource}[39m
+[16:42:00.758] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.vehiclesharingstaticdata.refreshStaticDataInDb. {key *.dataplatform.vehiclesharingstaticdata.refreshStaticDataInDb}[39m
+[16:42:00.759] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.vehiclesharingstaticdata.refreshVehicleAddresses. {key *.dataplatform.vehiclesharingstaticdata.refreshVehicleAddresses}[39m
+[16:42:00.759] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.nextbikeworker.fetchNextbikeFlexzones. {key *.dataplatform.nextbikeworker.fetchNextbikeFlexzones}[39m
+[16:42:00.760] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.nextbikeworker.saveNextbikeSystemRegions. {key *.dataplatform.nextbikeworker.saveNextbikeSystemRegions}[39m
+[16:42:00.761] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.nextbikeworker.refreshNextbikeData. {key *.dataplatform.nextbikeworker.refreshNextbikeData}[39m
+[16:42:00.762] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.rekolavehiclesharing.refreshRekolaGeofencingData. {key *.dataplatform.rekolavehiclesharing.refreshRekolaGeofencingData}[39m
+[16:42:00.762] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.rekolavehiclesharing.refreshRekolaTrackableData. {key *.dataplatform.rekolavehiclesharing.refreshRekolaTrackableData}[39m
+[16:42:00.763] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingGeofencingData. {key *.dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingGeofencingData}[39m
+[16:42:00.764] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingVehiclesData. {key *.dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingVehiclesData}[39m
+[16:42:00.764] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.limebikesharing.refreshLimeStaticData. {key *.dataplatform.limebikesharing.refreshLimeStaticData}[39m
+[16:42:00.765] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.limebikesharing.refreshLimeTrackableData. {key *.dataplatform.limebikesharing.refreshLimeTrackableData}[39m
+[16:42:00.766] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.refreshKsnkoData. {key *.dataplatform.wastecollection.refreshKsnkoData}[39m
+[16:42:00.767] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.refreshSensorVendorData. {key *.dataplatform.wastecollection.refreshSensorVendorData}[39m
+[16:42:00.768] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.refreshSensorMeasurements. {key *.dataplatform.wastecollection.refreshSensorMeasurements}[39m
+[16:42:00.769] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.refreshSensorPicks. {key *.dataplatform.wastecollection.refreshSensorPicks}[39m
+[16:42:00.770] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.updateSensorsFromTo. {key *.dataplatform.wastecollection.updateSensorsFromTo}[39m
+[16:42:00.770] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.updateSensorsForMonth. {key *.dataplatform.wastecollection.updateSensorsForMonth}[39m
+[16:42:00.771] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.updateSensorsForPreviousTwoMonths. {key *.dataplatform.wastecollection.updateSensorsForPreviousTwoMonths}[39m
+[16:42:00.772] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.collectPickDatesFromPsas. {key *.dataplatform.wastecollection.collectPickDatesFromPsas}[39m
+[16:42:00.773] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.containersChangeTask. {key *.dataplatform.wastecollection.containersChangeTask}[39m
+[16:42:00.773] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.iTopDownloadTaskRetry. {key *.dataplatform.wastecollection.iTopDownloadTaskRetry}[39m
+[16:42:00.774] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.updateBulkyContainersTask. {key *.dataplatform.wastecollection.updateBulkyContainersTask}[39m
+[16:42:00.775] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.sendDataToVenzeoTask. {key *.dataplatform.wastecollection.sendDataToVenzeoTask}[39m
+[16:42:00.775] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollection.psasRealPicksDates. {key *.dataplatform.wastecollection.psasRealPicksDates}[39m
+[16:42:00.776] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollectionyards.refreshDataInDB. {key *.dataplatform.wastecollectionyards.refreshDataInDB}[39m
+[16:42:00.777] [37mUSERLVL[39m: [36m[*] Waiting for messages in dataplatform.wastecollectionyards.updateDistrict. {key *.dataplatform.wastecollectionyards.updateDistrict}[39m
+[16:42:01.381] [32mINFO[39m: [36mStarted![39m
+[16:45:20.581] [37mUSERLVL[39m: [36m[>] dataplatform.wastecollection.iTopDownloadTaskRetry: received some data.[39m
+[16:45:20.595] [31mERROR[39m: [36m🔴 DEMO: Simulated transient error (DB connection timeout)[39m
+    error: {
+      "message": "🔴 DEMO: Simulated transient error (DB connection timeout)",
+      "class_name": "ITopDownloadTask",
+      "stack":
+          Error: 
+              at new AbstractGolemioError (C:\Workspace\core\node_modules\@golemio\errors\src\errors\AbstractGolemioError.ts:23:23)
+              at new GeneralError (C:\Workspace\core\node_modules\@golemio\errors\src\errors\GeneralError.ts:3:1)
+              at ITopDownloadTask.execute (C:\Workspace\waste-collection\src\integration-engine\workers\tasks\ITopDownloadTask.ts:33:19)
+              at ITopDownloadTask.validateAndExecute (C:\Workspace\core\src\integration-engine\workers\AbstractTask.ts:16:25)
+              at ITopDownloadTask.consume (C:\Workspace\core\src\integration-engine\workers\AbstractTaskWithoutValidation.ts:20:40)
+              at C:\Workspace\core\src\integration-engine\queueprocessors\QueueProcessor.ts:78:44
+              at QueueProcessor.defaultProcessor (C:\Workspace\core\src\integration-engine\queueprocessors\QueueProcessor.ts:139:19)
+              at C:\Workspace\core\src\integration-engine\queueprocessors\QueueProcessor.ts:76:38
+              at Channel.dispatchMessage (C:\Workspace\core\node_modules\amqplib\lib\channel.js:489:14)
+              at Channel.handleDelivery (C:\Workspace\core\node_modules\amqplib\lib\channel.js:498:17)
+      "module_name": "waste-collection",
+      "queue_name": "dataplatform.wastecollection.iTopDownloadTaskRetry",
+      "type": "GeneralError"
+    }
+[16:45:20.596] [31mERROR[39m: [36m[<] dataplatform.wastecollection.iTopDownloadTaskRetry: nack (no retry, message lost)[39m

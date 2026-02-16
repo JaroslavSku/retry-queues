@@ -1,0 +1,14 @@
+
+> @golemio/integration-engine@2.21.12 dev-start
+> ts-node-dev -r dotenv/config ./src/index.ts
+
+[INFO] 16:39:01 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.1, typescript ver. 5.1.3)
+[16:39:06.271] [32mINFO[39m: [36mCommit SHA: N/A[39m
+[16:39:06.369] [31mERROR[39m: [36mCould not start a server (listen EADDRINUSE: address already in use :::3006)
+ Error: 
+    at new AbstractGolemioError (C:\Workspace\core\node_modules\@golemio\errors\src\errors\AbstractGolemioError.ts:23:23)
+    at new FatalError (C:\Workspace\core\node_modules\@golemio\errors\src\errors\FatalError.ts:8:9)
+    at Server.<anonymous> (C:\Workspace\integration-engine\src\App.ts:194:33)
+    at Server.emit (node:events:524:28)
+    at emitErrorNT (node:net:1973:8)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)[39m

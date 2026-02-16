@@ -1,0 +1,157 @@
+
+> @golemio/integration-engine@2.21.12 dev-start
+> ts-node-dev -r dotenv/config ./src/index.ts
+
+[INFO] 18:21:31 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.1, typescript ver. 5.1.3)
+[18:21:36.119] [32mINFO[39m: [36mCommit SHA: N/A[39m
+[18:21:36.198] [32mINFO[39m: [36mListening at http://localhost:3006/[39m
+2026-02-15T17:21:36.359Z golemio:integration-engine:silly Executing (default): SELECT 1+1 AS result {
+  plain: true,
+  raw: true,
+  logging: [Function (anonymous)],
+  type: 'SELECT'
+}
+2026-02-15T17:21:37.049Z golemio:integration-engine:silly [StorageServiceFactory] Storage is disabled.
+(node:76964) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(sequelize) Warning: PostgresSQL does not support 'DOUBLE PRECISION' with LENGTH, UNSIGNED or ZEROFILL. Plain 'DOUBLE PRECISION' will be used instead. 
+>> Check: http://www.postgresql.org/docs/9.4/static/datatype.html
+(sequelize) Warning: PostgresSQL does not support 'INTEGER' with LENGTH, UNSIGNED or ZEROFILL. Plain 'INTEGER' will be used instead. 
+>> Check: http://www.postgresql.org/docs/9.4/static/datatype.html
+[18:21:43.127] [32mINFO[39m: [36mConnected to PostgreSQL![39m
+[18:21:36.360] [32mINFO[39m: [36mConnected to PostgreSQL![39m
+[18:21:42.411] [32mINFO[39m: [36mConnected to Redis![39m
+[18:21:42.465] [32mINFO[39m: [36m[AMQP] Connected to Queue![39m
+[18:21:43.059] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.airqualitystations.refresh1HDataInDB[39m
+[18:21:43.061] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.airqualitystations.refresh3HDataInDB[39m
+[18:21:43.062] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.airqualitystations.updateDistrict[39m
+[18:21:43.063] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshCameaDataLastXHoursInDB[39m
+[18:21:43.064] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshCameaDataPreviousDayInDB[39m
+[18:21:43.065] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshCameaDataSpecificDayInDB[39m
+[18:21:43.065] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.refreshEcoCounterDataInDB[39m
+[18:21:43.066] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.updateCamea[39m
+[18:21:43.067] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.bicyclecounters.updateEcoCounter[39m
+[18:21:43.067] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.citydistricts.refreshDataInDB[39m
+[18:21:43.068] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticsoict.fetchData[39m
+[18:21:43.069] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticsoict.fetchConsumption[39m
+[18:21:43.070] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticsoict.fetchAccessConfiguration[39m
+[18:21:43.071] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energetics.fetchVpalacXDaysData[39m
+[18:21:43.072] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energetics.fetchVpalacXHoursData[39m
+[18:21:43.073] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchMeasurementsFromProviders[39m
+[18:21:43.073] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchMeasurementsFromEEProviders[39m
+[18:21:43.074] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchMeasurementOptionsStaticData[39m
+[18:21:43.075] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchVeoliaMeasurements[39m
+[18:21:43.076] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchPpasMeasurements[39m
+[18:21:43.076] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchPpasEEMeasurements[39m
+[18:21:43.077] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.fetchPreElectroMeasurementsTask[39m
+[18:21:43.078] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.savePtasMeasurements[39m
+[18:21:43.079] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.energeticscommodity.processPreEanMeasurements[39m
+[18:21:43.080] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.fetchPpasMeasurements[39m
+[18:21:43.080] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processPrediData[39m
+[18:21:43.081] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoLookup[39m
+[18:21:43.082] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoBuildings[39m
+[18:21:43.082] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoStructures[39m
+[18:21:43.083] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.processEnoGeometry[39m
+[18:21:43.084] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.enapoenergetics.fetchPpasDistribution[39m
+[18:21:43.085] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.fcd.saveFloatingCarData[39m
+[18:21:43.085] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.fcd.saveRegionsData[39m
+[18:21:43.086] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.fcd.regionsDataRetention[39m
+[18:21:43.086] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.refreshCubes[39m
+[18:21:43.087] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getAnalytics[39m
+[18:21:43.088] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getSinks[39m
+[18:21:43.088] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getSinksHistoryPayloads[39m
+[18:21:43.089] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.getSinksHistory[39m
+[18:21:43.089] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.flowmeasurements.refreshMatViewPedestriansDetectApi[39m
+[18:21:43.090] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.counters.refreshEcoCounterDataInDB[39m
+[18:21:43.091] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.counters.updateEcoCounter[39m
+[18:21:43.091] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.chmu.downloadMeasurementsTask[39m
+[18:21:43.092] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.medicalinstitutions.refreshDataInDB[39m
+[18:21:43.093] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.medicalinstitutions.updateGeoAndDistrict[39m
+[18:21:43.094] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshSensorViews[39m
+[18:21:43.094] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshSensorDevices[39m
+[18:21:43.095] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshMeasurements[39m
+[18:21:43.095] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.microclimate.refreshMeasurementsById[39m
+[18:21:43.096] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mobileappstatistics.refreshAppStoreDataInDB[39m
+[18:21:43.097] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mobileappstatistics.refreshPlayStoreDataInDB[39m
+[18:21:43.097] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveAccountsDataToDB[39m
+[18:21:43.098] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveCouponsDataToDB[39m
+[18:21:43.098] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveCustomersDataToDB[39m
+[18:21:43.099] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveTokensDataToDB[39m
+[18:21:43.100] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveZonesDataToDB[39m
+[18:21:43.100] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.savePlacesPvPDataToDB[39m
+[18:21:43.101] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveVisitsPvPDataToDB[39m
+[18:21:43.101] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.mosbackend.saveVouchersPvPDataToDB[39m
+[18:21:43.102] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalauthorities.refreshDataInDB[39m
+[18:21:43.103] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalauthorities.refreshWaitingQueues[39m
+[18:21:43.104] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalauthorities.saveWaitingQueuesDataToHistory[39m
+[18:21:43.105] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipallibraries.refreshDataInDB[39m
+[18:21:43.105] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipallibraries.updateDistrict[39m
+[18:21:43.106] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalpolicestations.refreshDataInDB[39m
+[18:21:43.107] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.municipalpolicestations.updateAddressAndDistrict[39m
+[18:21:43.107] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.saveTrafficInfo[39m
+[18:21:43.108] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.saveTrafficRestrictions[39m
+[18:21:43.109] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.saveTrafficRestrictionsRegions[39m
+[18:21:43.109] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.regionsDataRetention[39m
+[18:21:43.110] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ndic.refreshGlobalNetworkData[39m
+[18:21:43.111] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveKoridConfToDB[39m
+[18:21:43.111] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveKoridDataToDB[39m
+[18:21:43.112] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateZtpParkings[39m
+[18:21:43.112] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.statictariffsworker.updateStaticTariffs[39m
+[18:21:43.113] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAddress[39m
+[18:21:43.114] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateLocationAddress[39m
+[18:21:43.114] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAddressAndName[39m
+[18:21:43.115] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAllParkingAdresses[39m
+[18:21:43.115] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateAllParkingsLocationAdresses[39m
+[18:21:43.116] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateMissingParkingsAddresses[39m
+[18:21:43.116] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateMissingParkingsLocationAddresses[39m
+[18:21:43.117] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveMrParkitData[39m
+[18:21:43.118] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.calculateAverageOccupancy[39m
+[18:21:43.118] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictParkingJobs[39m
+[18:21:43.119] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictParkingData[39m
+[18:21:43.119] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictPaymentJobs[39m
+[18:21:43.120] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictPaymentsData[39m
+[18:21:43.121] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictTariffsJobs[39m
+[18:21:43.121] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictTariffsData[39m
+[18:21:43.122] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIsphkMeasurements[39m
+[18:21:43.123] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictProhibitionsJobs[39m
+[18:21:43.124] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictProhibitionsDataTask[39m
+[18:21:43.124] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictEntrancesJobsTask[39m
+[18:21:43.125] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictEntrancesData[39m
+[18:21:43.126] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.savePmdpMeasurements[39m
+[18:21:43.127] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveBedrichovData[39m
+[18:21:43.128] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveGreenCenterMeasurements[39m
+[18:21:43.128] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateGreenCenterMeasurementJobs[39m
+[18:21:43.129] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveTskOffStreetMeasurements[39m
+[18:21:43.130] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.generateIptOictParkingMachinesTask[39m
+[18:21:43.130] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.saveIptOictParkingMachines[39m
+[18:21:43.131] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkings.updateSmart4CityData[39m
+[18:21:43.131] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingSections[39m
+[18:21:43.132] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingSectionLevel251[39m
+[18:21:43.133] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingSectionLevel253[39m
+[18:21:43.133] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskParkingMachines[39m
+[18:21:43.134] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.tskparkingworker.saveTskTariffs[39m
+[18:21:43.134] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.parkingsources.updateParkingSource[39m
+[18:21:43.135] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.playgrounds.refreshDataInDB[39m
+[18:21:43.136] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.playgrounds.updateAddressAndDistrict[39m
+[18:21:43.136] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rush-hour-aggregation.aggregateData[39m
+[18:21:43.137] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rush-hour-aggregation.refreshHistoricViews[39m
+[18:21:43.138] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rsdtmcosmmapping.RsdTmsOsmMappingRefresh[39m
+[18:21:43.138] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.vehiclesharingstaticdata.fetchStaticDataFromRemoteSource[39m
+[18:21:43.139] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.vehiclesharingstaticdata.refreshStaticDataInDb[39m
+[18:21:43.140] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.vehiclesharingstaticdata.refreshVehicleAddresses[39m
+[18:21:43.140] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.nextbikeworker.fetchNextbikeFlexzones[39m
+[18:21:43.141] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.nextbikeworker.saveNextbikeSystemRegions[39m
+[18:21:43.142] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.nextbikeworker.refreshNextbikeData[39m
+[18:21:43.142] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rekolavehiclesharing.refreshRekolaGeofencingData[39m
+[18:21:43.143] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.rekolavehiclesharing.refreshRekolaTrackableData[39m
+[18:21:43.144] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingGeofencingData[39m
+[18:21:43.144] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.ceskycarsharingvehiclesharing.refreshCeskyCarsharingVehiclesData[39m
+[18:21:43.145] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.limebikesharing.refreshLimeStaticData[39m
+[18:21:43.146] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.limebikesharing.refreshLimeTrackableData[39m
+[18:21:43.146] [32mINFO[39m: [36m[RETRY] Enabled for queue: dataplatform.wastecollection.refreshKsnkoData[39m
+[18:21:43.147] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshSensorVendorData[39m
+[18:21:43.147] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshSensorMeasurements[39m
+[18:21:43.148] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.refreshSensorPicks[39m
+[18:21:43.148] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateSensorsFromTo[39m
+[18:21:43.149] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateSensorsForMonth[39m
+[18:21:43.150] [37mUSERLVL[39m: [36m[RETRY] Disabled for queue: dataplatform.wastecollection.updateSensorsForPreviousTwoMonths[39m

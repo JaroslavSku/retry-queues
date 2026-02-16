@@ -1,0 +1,44 @@
+
+> @golemio/integration-engine@2.21.12 dev-start
+> ts-node-dev -r dotenv/config ./src/index.ts
+
+[INFO] 16:26:22 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.1, typescript ver. 5.1.3)
+[16:26:27.546] [32mINFO[39m: [36mCommit SHA: N/A[39m
+[16:26:27.627] [32mINFO[39m: [36mListening at http://localhost:3006/[39m
+2026-02-15T15:26:27.891Z golemio:integration-engine:silly Executing (default): SELECT 1+1 AS result {
+  plain: true,
+  raw: true,
+  logging: [Function (anonymous)],
+  type: 'SELECT'
+}
+2026-02-15T15:26:28.601Z golemio:integration-engine:silly [StorageServiceFactory] Storage is disabled.
+(node:64652) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[16:26:27.892] [32mINFO[39m: [36mConnected to PostgreSQL![39m
+[16:26:34.094] [32mINFO[39m: [36mConnected to Redis![39m
+[16:26:34.151] [32mINFO[39m: [36m[AMQP] Connected to Queue![39m
+[16:26:34.158] [31mERROR[39m: [36mChannel closed by server: 406 (PRECONDITION-FAILED) with message "PRECONDITION_FAILED - inequivalent arg 'durable' for exchange 'dataplatform' in vhost '/': received 'false' but current is 'true'"[39m
+    error: {
+      "type": "Error",
+      "message": "Channel closed by server: 406 (PRECONDITION-FAILED) with message \"PRECONDITION_FAILED - inequivalent arg 'durable' for exchange 'dataplatform' in vhost '/': received 'false' but current is 'true'\"",
+      "stack":
+          Error: Channel closed by server: 406 (PRECONDITION-FAILED) with message "PRECONDITION_FAILED - inequivalent arg 'durable' for exchange 'dataplatform' in vhost '/': received 'false' but current is 'true'"
+              at Channel.accept (C:\Workspace\core\node_modules\amqplib\lib\channel.js:324:19)
+              at Connection.mainAccept [as accept] (C:\Workspace\core\node_modules\amqplib\lib\connection.js:579:33)
+              at Socket.go (C:\Workspace\core\node_modules\amqplib\lib\connection.js:431:16)
+              at Socket.emit (node:events:524:28)
+              at emitReadable_ (node:internal/streams/readable:834:12)
+              at processTicksAndRejections (node:internal/process/task_queues:89:21)
+      "code": 406,
+      "classId": 40,
+      "methodId": 10
+    }
+[16:26:34.160] [33mWARN[39m: [36m[AMQP] Channel closing.[39m
+[16:26:34.171] [31mERROR[39m: [36mAmqpConnector: [AMQP] Error while creating AMQP Channel. (Operation failed: ExchangeDeclare; 406 (PRECONDITION-FAILED) with message "PRECONDITION_FAILED - inequivalent arg 'durable' for exchange 'dataplatform' in vhost '/': received 'false' but current is 'true'")
+ Error: 
+    at new AbstractGolemioError (C:\Workspace\core\node_modules\@golemio\errors\src\errors\AbstractGolemioError.ts:23:23)
+    at new FatalError (C:\Workspace\core\node_modules\@golemio\errors\src\errors\FatalError.ts:8:9)
+    at AmqpConnector.connect (C:\Workspace\core\src\helpers\data-access\amqp\AmqpConnector.ts:65:19)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at App.registerQueues (C:\Workspace\integration-engine\src\App.ts:143:25)
+    at App.start (C:\Workspace\integration-engine\src\App.ts:79:13)[39m

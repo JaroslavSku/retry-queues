@@ -1,0 +1,20 @@
+=========================================
+  TEST: RabbitMQ Retry Mechanism
+=========================================
+
+[1/6] Verifying RabbitMQ infrastructure...
+  ✓ RabbitMQ infrastructure ready
+
+[2/6] Verifying queue has x-dead-letter-exchange...
+  ✓ Queue has DLX configured
+
+[3/6] Starting integration-engine...
+/c/Workspace/rabbit-scripts/test-retry-integration.sh: line 49: pkill: command not found
+  ✓ Integration-engine started (PID: 3172)
+  ✓ Logs: /c/Workspace/rabbit-scripts/test-retry.log
+
+[4/6] Waiting for integration-engine to connect...
+..............................
+❌ ERROR: Timeout waiting for integration-engine to connect
+   Check logs: /c/Workspace/rabbit-scripts/test-retry.log
+/c/Workspace/rabbit-scripts/test-retry-integration.sh: line 77: kill: (3172) - No such process
